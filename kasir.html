@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Kasir Sederhana</title>
+</head>
+<body>
+    <script>
+        // ==============================
+        // SISTEM KASIR SEDERHANA
+        // ==============================
+
+        // Nama barang
+        let barang = "Mie Instan";
+
+        // Harga barang
+        let harga = 3000;
+
+        // Jumlah beli
+        let jumlah = 5;
+
+        // ==============================
+        // OPERATOR ARITMATIKA
+        // ==============================
+
+        // Menghitung total harga
+        let total = harga * jumlah;
+
+        console.log("Nama Barang : " + barang);
+        console.log("Harga Barang : " + harga);
+        console.log("Jumlah Beli : " + jumlah);
+        console.log("Total Belanja : " + total);
+
+        // ==============================
+        // OPERATOR PENUGASAN
+        // ==============================
+
+        // Tambahan biaya admin
+        total += 2000;
+
+        console.log("Total setelah biaya admin : " + total);
+
+        // Diskon Rp1000
+        total -= 1000;
+
+        console.log("Total setelah diskon : " + total);
+
+        // ==============================
+        // OPERATOR PEMBANDING
+        // ==============================
+
+        // Mengecek apakah pelanggan mendapat bonus
+        let bonus = total >= 15000;
+
+        console.log("Apakah mendapat bonus? : " + bonus);
+
+    </script>
+</body>
+</html>
